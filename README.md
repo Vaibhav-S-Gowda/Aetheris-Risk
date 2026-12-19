@@ -1,8 +1,6 @@
 # Aetheris Risk
 
-Aetheris Risk is an intelligent, real-time credit risk assessment application that integrates traditional credit analytics with country-level Environmental, Social, and Governance (ESG) sustainability metrics.
-
-The system allows credit underwriters and analysts to evaluate risk profiles, adjust model hyperparameters dynamically, and inspect performance benchmarks.
+> The system allows credit underwriters and analysts to evaluate risk profiles, adjust model hyperparameters dynamically, and inspect performance benchmarks.
 
 ---
 
